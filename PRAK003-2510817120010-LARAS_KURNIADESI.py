@@ -1,0 +1,1 @@
+print("Laras Berkata \"Saya Pasti Bisa\"")
